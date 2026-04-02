@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pitch Sequence Visualizer</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- Header bar -->
+    <header class="header">
+        <h1>Pitch Sequence Visualizer <span>/ at-bat replay</span></h1>
+    </header>
+
+    <!-- Main content area -->
+    <div class="main">
+
+        <!-- Canvas visualization panel -->
+        <div class="canvas-panel">
+            <div class="canvas-container">
+                <canvas id="field-canvas"></canvas>
+            </div>
+        </div>
+
+        <!-- Sidebar: JSON input and controls -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <label for="sample-select">Load At-Bat</label>
+                <select id="sample-select">
+                    <option value="">-- select --</option>
+                </select>
+            </div>
+
+            <div class="json-area">
+                <textarea
+                    id="json-input"
+                    spellcheck="false"
+                    placeholder='Paste at-bat JSON here...'
+                ></textarea>
+            </div>
+
+            <div id="error-display" class="error-display"></div>
+
+            <div class="sidebar-actions">
+                <button id="play-btn" class="btn btn-primary">Play</button>
+                <button id="replay-btn" class="btn" disabled>Replay</button>
+            </div>
+        </aside>
+
+    </div>
+</div>
+
+<!-- Scripts loaded in dependency order (no bundler needed) -->
+<script src="js/constants.js"></script>
+<script src="js/parser.js"></script>
+<script src="js/renderer.js"></script>
+<script src="js/animation.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>

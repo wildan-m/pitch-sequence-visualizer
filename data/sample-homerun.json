@@ -1,0 +1,30 @@
+{
+  "batter": { "name": "S. Ohtani", "hand": "left" },
+  "pitcher": { "name": "C. Burnes", "hand": "right" },
+  "pitches": [
+    {
+      "type": "cutter",
+      "velocity": 93,
+      "location": { "x": 0.6, "y": 0.4 },
+      "outcome": "ball"
+    },
+    {
+      "type": "curveball",
+      "velocity": 79,
+      "location": { "x": 0.45, "y": 0.85 },
+      "outcome": "strike_swinging"
+    },
+    {
+      "type": "fastball",
+      "velocity": 96,
+      "location": { "x": 0.5, "y": 0.5 },
+      "outcome": "hit",
+      "hit": {
+        "type": "fly_ball",
+        "direction": 15,
+        "distance": 420,
+        "result": "home_run"
+      }
+    }
+  ]
+}

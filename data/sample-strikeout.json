@@ -1,0 +1,42 @@
+{
+  "batter": { "name": "J. Soto", "hand": "left" },
+  "pitcher": { "name": "G. Cole", "hand": "right" },
+  "pitches": [
+    {
+      "type": "fastball",
+      "velocity": 98,
+      "location": { "x": 0.55, "y": 0.45 },
+      "outcome": "strike_looking"
+    },
+    {
+      "type": "slider",
+      "velocity": 89,
+      "location": { "x": 0.8, "y": 0.65 },
+      "outcome": "ball"
+    },
+    {
+      "type": "knuckleball",
+      "velocity": 85,
+      "location": { "x": 0.3, "y": 0.3 },
+      "outcome": "foul"
+    },
+    {
+      "type": "changeup",
+      "velocity": 87,
+      "location": { "x": 0.15, "y": 0.7 },
+      "outcome": "ball"
+    },
+    {
+      "type": "fastball",
+      "velocity": 99,
+      "location": { "x": 0.5, "y": 0.2 },
+      "outcome": "foul"
+    },
+    {
+      "type": "slider",
+      "velocity": 88,
+      "location": { "x": 0.85, "y": 0.75 },
+      "outcome": "strike_swinging"
+    }
+  ]
+}

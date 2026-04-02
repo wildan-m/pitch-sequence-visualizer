@@ -1,0 +1,48 @@
+{
+  "batter": { "name": "A. Judge", "hand": "right" },
+  "pitcher": { "name": "T. Glasnow", "hand": "right" },
+  "pitches": [
+    {
+      "type": "fastball",
+      "velocity": 97,
+      "location": { "x": 0.1, "y": 0.3 },
+      "outcome": "ball"
+    },
+    {
+      "type": "curveball",
+      "velocity": 80,
+      "location": { "x": 0.5, "y": 0.55 },
+      "outcome": "strike_looking"
+    },
+    {
+      "type": "slider",
+      "velocity": 90,
+      "location": { "x": 0.9, "y": 0.5 },
+      "outcome": "ball"
+    },
+    {
+      "type": "changeup",
+      "velocity": 86,
+      "location": { "x": 0.4, "y": 0.1 },
+      "outcome": "ball"
+    },
+    {
+      "type": "fastball",
+      "velocity": 98,
+      "location": { "x": 0.5, "y": 0.4 },
+      "outcome": "foul"
+    },
+    {
+      "type": "splitter",
+      "velocity": 88,
+      "location": { "x": 0.5, "y": 0.95 },
+      "outcome": "foul"
+    },
+    {
+      "type": "fastball",
+      "velocity": 96,
+      "location": { "x": 0.05, "y": 0.15 },
+      "outcome": "ball"
+    }
+  ]
+}
